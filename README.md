@@ -1,4 +1,4 @@
-# Super Heroine Chronicle — English Patch (v1.0)
+# Super Heroine Chronicle — English Patch (v1.2.0)
 **Nile's Workshop**
 
 An AI-assisted English translation patch for *Super Heroine Chronicle* (PS3 / PS Vita), covering the main story, menus, and UI.
