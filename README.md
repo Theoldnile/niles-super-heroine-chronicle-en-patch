@@ -10,7 +10,7 @@ An AI-assisted English translation patch for *Super Heroine Chronicle* (PS3 / PS
 ## How to Patch
 1. Download the latest `.zip` from the **[Releases](../../releases)** page.
 2. Extract the archive.
-3. Run the included **patcher `.exe`** (Windows) **or** open the **HTML patcher** in your browser.
+3. Run the `.bat` file (or the patcher `.exe` directly) on Windows, **or** open the **HTML patcher** in your browser.
 4. Point it to your decrypted game folder and follow the on-screen prompts.
 
 ## Bug Reports & Feedback
@@ -19,4 +19,4 @@ An AI-assisted English translation patch for *Super Heroine Chronicle* (PS3 / PS
 
 ## Credits
 * **Translation & Testing:** Nile (Nile's Workshop)
-* **Patcher & Tooling:** Gemini Neon via Google Antigravity
+* **Patcher & Tooling:** Neon
