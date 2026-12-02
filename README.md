@@ -19,4 +19,4 @@ An AI-assisted English translation patch for *Super Heroine Chronicle* (PS3 / PS
 
 ## Credits
 * **Translation & Testing:** Nile (Nile's Workshop)
-* **Patcher & Tooling:** Neon
+* **Patcher & Tooling:** Gemini Neon via Google Antigravity
