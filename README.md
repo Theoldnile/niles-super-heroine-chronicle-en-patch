@@ -12,7 +12,7 @@ DLC should also work as it's in with the main files. Just needs to be unlocked.
 ## How to Patch
 1. Download the latest `.zip` or html from the **[Releases](../../releases)** page.
 2. Extract the archive.
-3. Run the `.bat` file (or the patcher `.exe` directly) on Windows, **or** open the **HTML patcher** in your browser.
+3. Run the `.bat` file on Windows, **or** open the **HTML patcher** in your browser.
 4. Point it to your decrypted game folder and follow the on-screen prompts.
 
 ## Bug Reports & Feedback
