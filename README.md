@@ -1,5 +1,5 @@
 # Super Heroine Chronicle — English Patch (v1.2.0)
-**Nile's Workshop**
+**超ヒロイン戦記 (Chou Heroine Senki) | Nile's Workshop**
 
 An AI-assisted English translation patch for *Super Heroine Chronicle* (PS3 / PS Vita), covering the main story, menus, and UI.
 
