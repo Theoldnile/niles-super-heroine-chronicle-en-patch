@@ -8,13 +8,12 @@ An AI-assisted English translation patch for *Super Heroine Chronicle* (PS3 / PS
 * **PS Vita:** A fully decrypted game folder, including a decrypted `eboot.bin`.
 
 ## How to Patch
-1. Download the latest `.zip` from the **[Releases](../../releases)** page.
+1. Download the latest `.zip` or html from the **[Releases](../../releases)** page.
 2. Extract the archive.
 3. Run the `.bat` file (or the patcher `.exe` directly) on Windows, **or** open the **HTML patcher** in your browser.
 4. Point it to your decrypted game folder and follow the on-screen prompts.
 
 ## Bug Reports & Feedback
-* **Discord:** Find me in POW's Retro Translation server (`#super-heroine-chronicle` / Nile's Workshop).
 * **GitHub:** Open an issue in the **[Issues](../../issues)** tab with a screenshot and brief description of what happened.
 
 ## Credits
