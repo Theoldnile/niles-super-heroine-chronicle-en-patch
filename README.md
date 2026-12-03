@@ -5,6 +5,9 @@ An AI-assisted English translation patch for *Super Heroine Chronicle* (PS3 / PS
 
 DLC should also work as it's in with the main files. Just needs to be unlocked.
 
+> [!WARNING]
+> **PS3 Patch Status (v1.2.0):** PS3 patching is currently **broken** (causing an install data error on boot/install) and is under investigation. **PS Vita (`PCSG00228`)** patching is working as expected. Please hold off on applying the PS3 patch until a fix is released.
+
 ## Requirements
 * **PS3:** A pre-decrypted `PS3_GAME` folder containing `USRDIR`, with `EBOOT.BIN` decrypted into `EBOOT.ELF` (RPCS3 has a built-in binary decrypter you can use for this).
 * **PS Vita:** A fully decrypted game folder, including a decrypted `eboot.bin`.
