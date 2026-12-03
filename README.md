@@ -21,3 +21,5 @@ DLC should also work as it's in with the main files. Just needs to be unlocked.
 ## Credits
 * **Translation & Testing:** Nile (Nile's Workshop)
 * **Patcher & Tooling:** Gemimi Neon using Google's Antigravity
+
+Disclaimer: This has been tested and confirmed working on RPCS3 and Vita3K, but it has not been properly tested on real PS3 or PS Vita hardware yet. If you try it on real hardware, your mileage may vary. No games data is included with this patch. You need your own dump of the Japanese PS3 or PsVita game. Free, unofficial fan project, not affiliated with Bandai Namco.
